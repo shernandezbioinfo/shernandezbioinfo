@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there! I'm Sara Hernández 
 
-<!--
-**shernandezbioinfo/shernandezbioinfo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pharmacist specializing in **Bioinformatics and Biostatistics**. Currently pursuing my Master's degree at the **Carlos III Health Institute (ISCIII)**.
 
-Here are some ideas to get you started:
+### About Me
+- **Background:** B.Sc. in Pharmacy from Universidad Complutense de Madrid (UCM).
+- **Academic:** Achieved a **9.9/10** in my Bachelor's Thesis (TFG).
+- **Goal:** Leveraging computational methods to solve complex biological and pharmacological challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Interests
+- **Data Analysis:** Developing skills in **Python** and **R** for large-scale biological datasets.
+- **Structural Biology:** Interested in molecular interactions and computational drug design.
+- **Genomics & Health:** Exploring how bioinformatic pipelines can improve personalized medicine.
+
+### Tools & Skills
+- **Languages:** Learning Python, R, and Bash.
+- **Frameworks:** Linux environments, and Data Visualization.
+
+### Contact
+- **Email:** sarahernandezarribas@gmail.com
